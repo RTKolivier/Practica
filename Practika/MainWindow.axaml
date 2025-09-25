@@ -2,8 +2,110 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450" ClientSize="800,450"
         x:Class="Practika.MainWindow"
         Title="Practika">
-    Welcome to Avalonia!
+	<DockPanel
+		Background="#D8BFD8">
+		<StackPanel
+			DockPanel.Dock="Top"
+			Background="#FFE4B5"
+			Orientation="Horizontal">
+			<ComboBox
+				SelectionChanged="CityChaged"
+				Name="Filter"
+				PlaceholderText="Города:"
+				FontSize="20"
+				Width="150" Height="50"
+				VerticalContentAlignment="Center"
+				HorizontalContentAlignment="Center"
+				Margin="5, 10"
+				CornerRadius="45">
+			</ComboBox>
+			<CalendarDatePicker SelectedDateChanged="StartTourDateChanged"
+			                    Name="SelectedDate"
+			                    Height="50"
+			                    Width="150"/>
+			<Button
+				Click="CreateClient_OnClick"
+				Name="CreateClient"
+				Content="Регистрация\Авторизация"
+				FontSize="20"
+				Width="280" Height="50"
+				CornerRadius="45"
+				VerticalContentAlignment="Center"
+				HorizontalContentAlignment="Right"
+				Margin="5, 10">	
+			</Button>
+		</StackPanel>
+		<StackPanel
+			 Orientation="Vertical"
+					VerticalAlignment="Center"
+					HorizontalAlignment="Center"
+					Margin="20,20,20,20">
+			<ScrollViewer
+				Height="500">
+				<ListBox
+					Width="750"
+					Name="TourList"
+					Background="#FFEFD5">
+					<ListBox.ItemTemplate>
+						<DataTemplate
+							x:CompileBindings="False">
+							<Grid
+								ColumnDefinitions="450,300">
+								<StackPanel
+									Grid.Column="0">
+									<StackPanel
+										Orientation="Vertical">
+										<TextBlock
+											FontSize="24"
+											Text="{Binding TourCity.CityName}">
+										</TextBlock>
+										<TextBlock
+											FontSize="20"
+											Text="{Binding TourHotelNavigation.HotelName}">
+										</TextBlock>
+										<TextBlock
+											FontSize="20"
+											FontWeight="Bold"
+											Text="Начало Тура:"></TextBlock>
+										<TextBlock
+											FontSize="20"
+											Text="{Binding TourStart}">
+										</TextBlock>
+										<TextBlock
+											FontSize="20"
+											FontWeight="Bold"
+											Text="Конец Тура:"></TextBlock>
+										<TextBlock
+											FontSize="20"
+											Text="{Binding TourFinish}">
+										</TextBlock>
+									</StackPanel>
+									
+								</StackPanel>
+								<StackPanel
+									VerticalAlignment="Center"
+									Grid.Column="1">
+									<Button Grid.Column="1"
+									        Click="SeeMore_OnClick"
+									        Name="SeeMore"
+									        Content="Посмотреть подробнее"
+									        FontSize="22"
+									        Tag="{Binding TourId}"
+									        Width="280" Height="50"
+									        CornerRadius="45"
+									        VerticalContentAlignment="Center"
+									        HorizontalContentAlignment="Right"
+									        >
+									</Button>
+								</StackPanel>
+							</Grid>
+						</DataTemplate>
+					</ListBox.ItemTemplate>
+				</ListBox>
+			</ScrollViewer>
+		</StackPanel>
+	</DockPanel>
 </Window>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="Practika/AddTour.axaml" value="Practika/Practika.csproj" />
+        <entry key="Practika/App.axaml" value="Practika/Practika.csproj" />
+        <entry key="Practika/ClientAuto.axaml" value="Practika/Practika.csproj" />
+        <entry key="Practika/ClientReg.axaml" value="Practika/Practika.csproj" />
+        <entry key="Practika/MainWindow.axaml" value="Practika/Practika.csproj" />
+        <entry key="Practika/SeeMore.axaml" value="Practika/Practika.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

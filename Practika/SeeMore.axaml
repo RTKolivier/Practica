@@ -1,0 +1,52 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450" ClientSize="800, 400"
+        x:Class="Practika.SeeMore"
+        Title="SeeMore">
+       
+            <DockPanel
+                Background="#D8BFD8">
+                <StackPanel
+                    Background="#FFE4B5"
+                    Orientation="Vertical"
+                    Margin="10,10,10,10">
+                    <TextBlock
+                        FontSize="20"
+                        Name="TourCity">
+                    </TextBlock>
+                    <TextBlock
+                        FontSize="20"
+                        Name="TourHotel">
+                    </TextBlock>
+                    <TextBlock
+                        FontWeight="Bold"
+                        FontSize="20"
+                        Text="Начало Тура:">
+                    </TextBlock>
+                    <TextBlock
+                        FontSize="20"
+                        Name="StartTour">
+                    </TextBlock>
+                    <TextBlock
+                        FontWeight="Bold"
+                        FontSize="20"
+                        Text="Конец Тура:">
+                    </TextBlock>
+                    <TextBlock
+                        FontSize="20" Name="EndTour">
+                    </TextBlock>
+                    <TextBlock
+                        FontWeight="Bold"
+                        FontSize="20"
+                        Text="Описание Тура:"></TextBlock>
+                    <TextBlock
+                        FontSize="20"
+                        TextWrapping="Wrap"
+                        Name="Desc"></TextBlock>
+                    <Button
+                        Content="Забронировать"></Button>
+                </StackPanel>
+            </DockPanel>
+</Window>
